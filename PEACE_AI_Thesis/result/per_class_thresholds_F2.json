@@ -1,0 +1,13 @@
+{
+  "angry": 0.0025,
+  "anxious": 0.0025,
+  "calm": 0.0025,
+  "confused": 0.0025,
+  "fearful": 0.34500000000000003,
+  "frustrated": 0.0025,
+  "hopeless": 0.0025,
+  "panicked": 0.0025,
+  "relieved": 0.0025,
+  "sad": 0.22,
+  "worried": 0.0025
+}

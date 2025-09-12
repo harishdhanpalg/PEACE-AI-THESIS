@@ -1,0 +1,52 @@
+{
+  "CSV_PATH": "/content/drive/MyDrive/Project/Csv",
+  "AUDIO_ROOT": "/content/drive/MyDrive/Project/Dataset",
+  "OUTPUT_DIR": "/content/drive/MyDrive/Project/result",
+  "COL_TEXT": "text",
+  "COL_LABEL": "emotion",
+  "COL_NAME": "output_name",
+  "EMOTION_TO_DIR": {
+    "frustrated": "1_Frustrated",
+    "fearful": "2_Fearful",
+    "panicked": "3_Panicked",
+    "sad": "4_Sad",
+    "angry": "5_angry",
+    "anxious": "6_anxious",
+    "hopeless": "7_Hopeless",
+    "relieved": "8_relieved",
+    "worried": "9_worried",
+    "confused": "10_confused",
+    "calm": "11_calm"
+  },
+  "WAV2VEC_MODEL": "facebook/wav2vec2-base",
+  "BERT_MODEL": "distilbert-base-uncased",
+  "TARGET_SR": 16000,
+  "MAX_AUDIO_SECONDS": 8.0,
+  "MAX_TEXT_LEN": 128,
+  "EPOCHS": 3,
+  "BATCH_SIZE": 4,
+  "LR": 2e-05,
+  "WEIGHT_DECAY": 0.0001,
+  "WARMUP_EPOCHS": 1,
+  "GRAD_CLIP": 1.0,
+  "SEED": 42,
+  "VAL_SIZE": 0.2,
+  "NUM_WORKERS": 0,
+  "USE_AMP": true,
+  "DEVICE": "cuda",
+  "AUG_PROB": 0.6,
+  "NOISE_SNR_DB": [
+    5,
+    20
+  ],
+  "TIME_SHIFT_MAX_FRAC": 0.1,
+  "GAIN_RANGE_DB": [
+    -3.0,
+    3.0
+  ],
+  "SPEC_AUG": true,
+  "SPEC_T_MASKS": 2,
+  "SPEC_T_MAX_PCT": 0.15,
+  "SPEC_F_MASKS": 2,
+  "SPEC_F_MAX_PCT": 0.25
+}
